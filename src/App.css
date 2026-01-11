@@ -1,0 +1,97 @@
+.App {
+  font-family: Arial, sans-serif;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px 10px;
+  background: #f0f0f0;
+  min-height: 100vh;
+}
+
+h1 {
+  text-align: center;
+  color: #003366;
+  margin-bottom: 30px;
+}
+
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 40px;
+  padding: 0 10px;
+}
+
+.form input,
+.form textarea {
+  padding: 10px;
+  font-size: 16px;
+  flex: 1 1 300px;
+  min-width: 200px;
+}
+
+.form button {
+  padding: 10px 25px;
+  background: #003366;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.board {
+  position: relative;
+  min-height: 600px;
+  background: #ddd;
+  border-radius: 12px;
+  padding: 20px;
+  overflow: hidden;
+}
+
+.notice {
+  position: absolute;
+  width: 270px;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  cursor: move;
+  user-select: none;
+}
+
+.notice h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+}
+
+.notice p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.notice small {
+  display: block;
+  margin-top: 12px;
+  color: #555;
+}
+
+.delete-btn {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  background: none;
+  border: none;
+  font-size: 26px;
+  cursor: pointer;
+  color: #c00;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .form {
+    flex-direction: column;
+  }
+  .notice {
+    width: 90%;
+    max-width: 300px;
+  }
+}
